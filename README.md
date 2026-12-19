@@ -29,11 +29,11 @@ $\color{#CCE5F4}{------------------ }$
      $\color{#B6CDF0}{ ~not ~too ~far. }$
 
      
-   $\color{#9BA2DE}{ ~genuine ~insults ~or ~" ~joke ~" ~WILL ~lead ~to   }$ $\color{#7873BD}{ ~me ~distancing ~myself ~because ~i ~need ~space. }$ $\color{#6760C2}{ ~if ~i ~am ~in ~the ~wrong ~, ~i ~will ~apologize ~instantly   }$ $\color{#6760C2}{ ~but ~i ~STILL ~need ~space ~for ~a ~few ~days.  }$ $\color{#6760C2}{ ~take ~my ~IWEC/IWECARE ~status ~seriously.   }$
+   $\color{#9BA2DE}{ ~genuine ~insults ~or ~" ~joke ~" ~WILL ~lead ~to   }$ $\color{#7873BD}{ ~me ~distancing ~myself ~because ~i ~need ~space. }$ $\color{#6760C2}{ ~if ~i ~am ~in ~the ~wrong ~, ~i ~will ~apologize ~instantly   }$ $\color{#B6CDF0}{ ~but ~i ~STILL ~need ~space ~for ~a ~few ~days.  }$ $\color{#6760C2}{ ~take ~my ~IWEC/IWECARE ~status ~seriously.   }$
 
    $\color{#9BA2DE}{ ~2. ~my ~personality  }$
 
-   $\color{#9BA2DE}{ ~at ~first ~glance ~i ~MIGHT ~be ~quiet, ~because ~im  }$ $\color{#9BA2DE}{ ~mostly ~shy ~when ~im ~alone. ~but ~trust ~me ~when   }$ $\color{#9BA2DE}{ ~u ~become ~my ~oomf ~i ~am ~really ~crazy ~LMAOO..  }$ $\color{#9BA2DE}{ ~so ~dont ~hesitate ~to ~interact ~daily ~with ~me!   }$
+   $\color{#9BA2DE}{ ~at ~first ~glance ~i ~MIGHT ~be ~quiet, ~because ~im  }$ $\color{#B6CDF0}{ ~mostly ~shy ~when ~im ~alone. ~but ~trust ~me ~when   }$ $\color{#9BA2DE}{ ~u ~become ~my ~oomf ~i ~am ~really ~crazy ~LMAOO..  }$ $\color{#B6CDF0}{ ~so ~dont ~hesitate ~to ~interact ~daily ~with ~me!   }$
 
      
   </details>
