@@ -21,11 +21,11 @@ $\color{#CCE5F4}{------------------ }$
   <details>
     <summary> $\color{#D7ECF6}{ ~✷ ~. ~𝓑efore }$ $\color{#FFFFFF}{𝓨ou}$ $\color{#D7ECF6}{ ~𝓘nteract }$
     </summary>    <p>
-     $\color{#D7ECF6}{ ~𝄞 ~. ~Name ~: ~Viv/Viverie  }$
-     $\color{#A1ABE4}{ ~♫ ~. ~Pronoun ~: ~She/Any }$
-     $\color{#D7ECF6}{ ~☘︎ ~. ~Birthday ~: ~𝟗th ~of ~𝐌arch  }$
-     $\color{#A1ABE4}{ ~⚔ ~. ~Type ~: ~Pisces ~𝐈𝐍𝐅𝐉 ~sp629 ~2w1 
-~𝐌el.   }$
+     $\color{#FFFFFF}{ ~Iwcare ~always. ~i ~have ~a ~bit ~of  }$
+     $\color{#D7ECF6}{ sensitivity ~issues ~towards ~insults. }$
+     $\color{#B6CDF0}{ ~joke ~insult ~is ~okay ~but ~not ~too ~far. }$
+     $\color{#9BA2DE}{ ~genuine ~insults ~WILL ~lead ~to   }$ $\color{#CCE5F4}{ ~me ~distancing ~myself ~because ~i ~need ~space. }$
+     
   </details>
   
 
