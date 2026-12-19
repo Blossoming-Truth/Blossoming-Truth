@@ -8,7 +8,7 @@ $\color{#FF0000}{~~~~~~~~~~~}$ <img width="25" height="23" alt="IMG_20261219_103
 
 $\color{#CCE5F4}{------------------ }$
  
-  <details>
+$\color{#A0AAE3}{ ~~~~~~~~~~~~}$   <details>
     <summary> $\color{#CCE5F4}{~ ✿ ~. ~𝓐bout }$ $\color{#A0AAE3}{~me ~!}$ </summary>
     <p>
      $\color{#D7ECF6}{ ~𝄞 ~. ~Name ~: ~Viv/Viverie  }$
