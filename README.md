@@ -17,6 +17,16 @@ $\color{#CCE5F4}{------------------ }$
      $\color{#A1ABE4}{ ~⚔ ~. ~Type ~: ~Pisces ~𝐈𝐍𝐅𝐉 ~sp629 ~2w1 
 ~𝐌el.   }$
   </details>
+
+  <details>
+    <summary> $\color{#D7ECF6}{ ~✷ ~. ~𝓑efore }$ $\color{#FFFFFF}{𝓨ou}$ $\color{#D7ECF6}{ ~𝓘nteract }$
+    </summary>    <p>
+     $\color{#D7ECF6}{ ~𝄞 ~. ~Name ~: ~Viv/Viverie  }$
+     $\color{#A1ABE4}{ ~♫ ~. ~Pronoun ~: ~She/Any }$
+     $\color{#D7ECF6}{ ~☘︎ ~. ~Birthday ~: ~𝟗th ~of ~𝐌arch  }$
+     $\color{#A1ABE4}{ ~⚔ ~. ~Type ~: ~Pisces ~𝐈𝐍𝐅𝐉 ~sp629 ~2w1 
+~𝐌el.   }$
+  </details>
   
 
 
