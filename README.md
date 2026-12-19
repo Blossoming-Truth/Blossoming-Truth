@@ -9,7 +9,7 @@ $\color{#FF0000}{~~~~~~~~~~~}$ <img width="25" height="23" alt="IMG_20261219_103
   <details>
     <summary> $\color{#CCE5F4}{~ ✿ ~. ~𝓐bout }$ $\color{#A0AAE3}{~me ~!}$ </summary>
     <p>
-     $\color{#D48262}{ blblblala test }$ $\color{#C96F5C}{ blblalabsal test}$
+     $\color{#D7ECF6}{ ~✿ ~. ~Name ~: ~Viv/Viverie  }$ $\color{#C96F5C}{ blblalabsal test}$
   </details>
   
 
