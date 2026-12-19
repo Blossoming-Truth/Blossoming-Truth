@@ -21,10 +21,12 @@ $\color{#CCE5F4}{------------------ }$
   <details>
     <summary> $\color{#D7ECF6}{ ~✷ ~. ~𝓑efore }$ $\color{#FFFFFF}{𝓨ou}$ $\color{#D7ECF6}{ ~𝓘nteract }$
     </summary>    <p>
-     $\color{#FFFFFF}{ ~Iwcare ~always. ~i ~have ~a ~bit ~of  }$
-     $\color{#D7ECF6}{ sensitivity ~issues ~towards ~insults. }$
-     $\color{#B6CDF0}{ ~joke ~insult ~is ~okay ~but ~not ~too ~far. }$
-     $\color{#9BA2DE}{ ~genuine ~insults ~WILL ~lead ~to   }$ $\color{#CCE5F4}{ ~me ~distancing ~myself ~because ~i ~need ~space. }$
+     $\color{#FFFFFF}{ ~Iwcare ~always. ~i ~have ~a ~bit ~of ~sensitivity }$
+     $\color{#D7ECF6}{ ~issues ~towards ~insults. ~jokes ~are }$
+     $\color{#B6CDF0}{ ~okay ~but ~not ~too ~far. }$
+
+     
+   $\color{#9BA2DE}{ ~genuine ~insults ~WILL ~lead ~to   }$ $\color{#CCE5F4}{ ~me ~distancing ~myself ~because ~i ~need ~space. }$
      
   </details>
   
