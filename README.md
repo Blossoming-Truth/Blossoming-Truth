@@ -21,12 +21,18 @@ $\color{#CCE5F4}{------------------ }$
   <details>
     <summary> $\color{#D7ECF6}{ ~✷ ~. ~𝓑efore }$ $\color{#FFFFFF}{𝓨ou}$ $\color{#D7ECF6}{ ~𝓘nteract }$
     </summary>    <p>
-     $\color{#FFFFFF}{ ~Iwcare ~always. ~i ~have ~a ~bit ~of ~sensitivity }$
-     $\color{#D7ECF6}{ ~issues ~towards ~insults. ~jokes ~are }$
-     $\color{#B6CDF0}{ ~okay ~but ~not ~too ~far. }$
+     
+   $\color{#9BA2DE}{ ~1. ~how ~i ~take ~argument/confrontation   }$
+   
+   $\color{#FFFFFF}{ ~Iwcare ~always. ~i ~have ~a ~bit ~of ~sensitivity }$
+     $\color{#D7ECF6}{ ~issues ~towards ~insults. ~jokes ~are ~okay ~but }$
+     $\color{#B6CDF0}{ ~not ~too ~far. }$
 
      
-   $\color{#9BA2DE}{ ~genuine ~insults ~WILL ~lead ~to   }$ $\color{#CCE5F4}{ ~me ~distancing ~myself ~because ~i ~need ~space. }$
+   $\color{#9BA2DE}{ ~genuine ~insults ~or ~" ~joke ~" ~WILL ~lead ~to   }$ $\color{#7873BD}{ ~me ~distancing ~myself ~because ~i ~need ~space. }$ $\color{#6760C2}{ ~if ~i ~am ~in ~the ~wrong ~, ~i ~will ~apologize ~instantly   }$ $\color{#6760C2}{ ~but ~i ~STILL ~need ~space ~for ~a ~few ~days.  }$ $\color{#6760C2}{ ~take ~my ~IWEC/IWECARE ~status ~seriously.   }$
+
+   $\color{#9BA2DE}{ ~2. ~my ~personality  }$
+
      
   </details>
   
