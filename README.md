@@ -40,7 +40,7 @@ $\color{#A0AAE3}{ ~~~~~~~~~~~~}$   <details>
 
 
   <details>
-    <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y ~𝓐wesome }$ $\color{#A0AAE3}{~𝓕riendgroup ~!}$ </summary>
+    <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y ~𝓐wesome }$ $\color{#FFFFFF}{ ~𝓐wesome }$  $\color{#A0AAE3}{~𝓕riendgroup ~!}$ </summary>
     <p>
      $\color{#D7ECF6}{ ~im ~tagging ~yall ~tmr ~im ~tired  }$
      $\color{#A1ABE4}{ ~~~~~~~~ }$
