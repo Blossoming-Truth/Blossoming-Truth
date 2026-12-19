@@ -11,6 +11,9 @@ $\color{#FF0000}{~~~~~~~~~~~}$ <img width="25" height="23" alt="IMG_20261219_103
     <p>
      $\color{#D7ECF6}{ ~✿ ~. ~Name ~: ~Viv/Viverie  }$
      $\color{#A1ABE4}{ ~♫ ~. ~Pronoun ~: ~She/Any }$
+     $\color{#D7ECF6}{ ~☘︎ ~. ~Birthday ~: ~𝟗th of 𝐌arch  }$
+     $\color{#A1ABE4}{ ~✿ ~. ~Type ~: ~Pisces ~𝐈𝐍𝐅𝐉 sp629 2w1 
+𝐌el.   }$
   </details>
   
 
