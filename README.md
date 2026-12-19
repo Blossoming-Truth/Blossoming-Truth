@@ -5,14 +5,16 @@
 
 
 $\color{#FF0000}{~~~~~~~~~~~}$ <img width="25" height="23" alt="IMG_20261219_103415" src="https://github.com/user-attachments/assets/639d2d68-ff1b-458e-87bc-c9dfff625e67" /> $\color{#CCE5F4}{~ welcome}$ $\color{#FFFFFF}{ ~my }$ $\color{#A0AAE3}{ ~dear. }$ <img width="27" height="23" alt="IMG_20261219_103435" src="https://github.com/user-attachments/assets/91265680-5302-4158-93ab-4aa846be5f52" />
+
+$\color{#CCE5F4}{------------------ }$
  
   <details>
     <summary> $\color{#CCE5F4}{~ ✿ ~. ~𝓐bout }$ $\color{#A0AAE3}{~me ~!}$ </summary>
     <p>
-     $\color{#D7ECF6}{ ~✿ ~. ~Name ~: ~Viv/Viverie  }$
+     $\color{#D7ECF6}{ ~𝄞 ~. ~Name ~: ~Viv/Viverie  }$
      $\color{#A1ABE4}{ ~♫ ~. ~Pronoun ~: ~She/Any }$
      $\color{#D7ECF6}{ ~☘︎ ~. ~Birthday ~: ~𝟗th ~of ~𝐌arch  }$
-     $\color{#A1ABE4}{ ~✿ ~. ~Type ~: ~Pisces ~𝐈𝐍𝐅𝐉 ~sp629 ~2w1 
+     $\color{#A1ABE4}{ ~⚔ ~. ~Type ~: ~Pisces ~𝐈𝐍𝐅𝐉 ~sp629 ~2w1 
 ~𝐌el.   }$
   </details>
   
