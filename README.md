@@ -33,7 +33,7 @@ $\color{#CCE5F4}{------------------ }$
 
    $\color{#9BA2DE}{ ~2. ~my ~personality  }$
 
-   $\color{#9BA2DE}{ ~at ~first ~glance ~i ~MIGHT ~be ~quiet, ~because ~im  }$ $\color{#9BA2DE}{ ~mostly ~shy ~when ~im ~alone. ~but ~trust ~me ~when   }$ $\color{#9BA2DE}{ ~u ~become ~my ~oomf ~i ~am ~really ~crazy ~LMAOO..  }$ $\color{#9BA2DE}{ ~so ~dont ~hesitate ~to ~interact ~daily ~with ~me~!   }$
+   $\color{#9BA2DE}{ ~at ~first ~glance ~i ~MIGHT ~be ~quiet, ~because ~im  }$ $\color{#9BA2DE}{ ~mostly ~shy ~when ~im ~alone. ~but ~trust ~me ~when   }$ $\color{#9BA2DE}{ ~u ~become ~my ~oomf ~i ~am ~really ~crazy ~LMAOO..  }$ $\color{#9BA2DE}{ ~so ~dont ~hesitate ~to ~interact ~daily ~with ~me!   }$
 
      
   </details>
