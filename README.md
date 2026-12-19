@@ -2,3 +2,6 @@
 <img width="1138" height="237" alt="IMG_20261219_101940" src="https://github.com/user-attachments/assets/4d583cf5-10e3-4ab9-9947-033d44e272cd" />
 
 <img width="901" height="958" alt="IMG_20261219_102041" src="https://github.com/user-attachments/assets/4fa5e0c5-0be1-48e8-8e58-7ec210cdc4f9" />
+
+
+<img width="25" height="23" alt="IMG_20261219_103415" src="https://github.com/user-attachments/assets/639d2d68-ff1b-458e-87bc-c9dfff625e67" /> $\color{#CCE5F4}{𝓥iv}$ $\color{#FFFFFF}{~/}$ $\color{#A0AAE3}{𝓥iverie}$ <img width="25" height="23" alt="IMG_20261219_103435" src="https://github.com/user-attachments/assets/91265680-5302-4158-93ab-4aa846be5f52" />
