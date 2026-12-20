@@ -58,7 +58,7 @@ $\color{#A1ABE4}{ ~✈︎ ~.  }$ <a href="https://github.com/Fufuyio1206">@Fufuy
 
 $\color{#A1ABE4}{ ~𖤓 ~. }$ <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a>
 
-$\color{#FFFFFF}{ ~➴ ~. }$ <a href="https://github.com/NatureRos3">@NatureRos3</a>
+$\color{#A1ABE4}{ ~➴ ~. }$ <a href="https://github.com/NatureRos3">@NatureRos3</a>
 
 
 $\color{#A1ABE4}{ ~☯︎ ~.  }$ <a href="https://github.com/oversleptt">@oversleptt</a> 
@@ -67,7 +67,7 @@ $\color{#A1ABE4}{ ~✵ ~.  }$ <a href="https://github.com/raysinet-tea">@raysine
 
 $\color{#A1ABE4}{ ~✧ ~.  }$ <a href="https://github.com/SIGMATHEGOAT">@SIGMATHEGOAT</a> 
 
-$\color{#D7ECF6}{ ~𝄞 ~. }$ <a href="https://github.com/StanMarshK1nn1e">@StanMarshKinnie</a> 
+$\color{#A1ABE4}{ ~𝄞 ~. }$ <a href="https://github.com/StanMarshK1nn1e">@StanMarshKinnie</a> 
 
 $\color{#A1ABE4}{ ~𐙚  ~. }$ <a href="https://github.com/Sera741">@Sera741</a>
 
