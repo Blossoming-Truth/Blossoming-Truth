@@ -40,11 +40,16 @@ $\color{#A0AAE3}{ ~~~~~~~~~~~~}$   <details>
 
 
   <details>
-    <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y }$ $\color{#FFFFFF}{ ~𝓐wesome }$  $\color{#A0AAE3}{~𝓕riendos ~!}$ </summary>
+    <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y }$ $\color{#FFFFFF}{ ~𝓐wesome }$  $\color{#A0AAE3}{~𝓕riendos ~+ ~𝓕riendgroup ~!}$ </summary>
     <p>
 
-$\color{#A1ABE4}{ ~1. }$ <a href="https://github.com/NatureRos3">@NatureRos3</a> $\color{#A1ABE4}{ ~HI ~HI ~HELLO!! ~>_< }$
+$\color{#A1ABE4}{ ~1. }$ <a href="https://github.com/NatureRos3">@NatureRos3</a> $\color{#A1ABE4}{ ~HI ~HI ~HELLO!!  }$
 
+$\color{#A1ABE4}{ ~2. }$ <a href="https://github.com/StanMarshK1nn1e">@StanMarshKinnie</a> $\color{#FFFFFF}{ ~hellow  }$
+
+$\color{#A1ABE4}{ ~3. }$ <a href="https://github.com/Sera741">@Sera741</a> $\color{#A1ABE4}{ ~hallooo! ~is ~been ~awhile  }$
+
+$\color{#A1ABE4}{ ~4. }$ <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> $\color{#D7ECF6}{ ~yo ~hellloooo!!  }$
    
   </details>
   
