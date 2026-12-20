@@ -40,12 +40,12 @@ $\color{#A0AAE3}{ ~~~~~~~~~~~~}$   <details>
 
 
   <details>
-    <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y }$ $\color{#FFFFFF}{ ~𝓐wesome }$  $\color{#A0AAE3}{~𝓕riendgroup ~!}$ </summary>
+    <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y }$ $\color{#FFFFFF}{ ~𝓐wesome }$  $\color{#A0AAE3}{~𝓕riendos ~!}$ </summary>
     <p>
-     $\color{#D7ECF6}{ ~im ~tagging ~yall ~tmr ~im ~tired  }$
-     $\color{#A1ABE4}{ ~~~~~~~~ }$
-     $\color{#D7ECF6}{ ~~~~~~~~~  }$
-     $\color{#A1ABE4}{ ~~~~~~~  }$
+
+$\color{#A1ABE4}{ ~1. }$ <a href="https://github.com/NatureRos3">@NatureRos3</a> $\color{#A1ABE4}{ ~HI ~HI ~HELLO!! ~>_< }$
+
+   
   </details>
   
 
