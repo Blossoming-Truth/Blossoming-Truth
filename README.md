@@ -43,39 +43,38 @@ $\color{#A0AAE3}{ ~~~~~~~~~~~~}$   <details>
     <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y }$ $\color{#FFFFFF}{ ~𝓐wesome }$  $\color{#A0AAE3}{~𝓕riendos ~!}$ </summary>
     <p>
 
+
+
+
+$\color{#A1ABE4}{ ~❀ ~.  }$ <a href="https://github.com/d0ombringer">@d0ombringer</a> 
+
+$\color{#A1ABE4}{ ~✮ ~.  }$ <a href="https://github.com/deviousduoz">@deviosduoz</a> 
+
+$\color{#A1ABE4}{ ~☁︎ ~.  }$ <a href="https://github.com/Duchess-swn">@Duchess-swn</a> 
+
+$\color{#A1ABE4}{ ~☾ ~.  }$ <a href="https://github.com/elolovesclownzy">@elolovesclownzy</a> 
+
+$\color{#A1ABE4}{ ~✈︎ ~.  }$ <a href="https://github.com/Fufuyio1206">@Fufuyio1206</a> 
+
+$\color{#A1ABE4}{ ~𖤓 ~. }$ <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a>
+
 $\color{#FFFFFF}{ ~➴ ~. }$ <a href="https://github.com/NatureRos3">@NatureRos3</a>
+
+
+$\color{#A1ABE4}{ ~☯︎ ~.  }$ <a href="https://github.com/oversleptt">@oversleptt</a> 
+
+$\color{#A1ABE4}{ ~✵ ~.  }$ <a href="https://github.com/raysinet-tea">@raysinet-tea</a> 
+
+$\color{#A1ABE4}{ ~✧ ~.  }$ <a href="https://github.com/SIGMATHEGOAT">@SIGMATHEGOAT</a> 
 
 $\color{#D7ECF6}{ ~𝄞 ~. }$ <a href="https://github.com/StanMarshK1nn1e">@StanMarshKinnie</a> 
 
 $\color{#A1ABE4}{ ~𐙚  ~. }$ <a href="https://github.com/Sera741">@Sera741</a>
 
-$\color{#FFFFFF}{ ------------------ }$
 
-$\color{#9BA2DE}{ ~𝓣he ~friendgroup ~! }$
+$\color{#A1ABE4}{ ~⚡︎ ~.  }$ <a href="https://github.com/vilesight">@vilesight</a> 
 
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a>
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/d0ombringer">@d0ombringer</a> 
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/deviousduoz">@deviosduoz</a> 
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/Duchess-swn">@Duchess-swn</a> 
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/elolovesclownzy">@elolovesclownzy</a> 
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/Fufuyio1206">@Fufuyio1206</a> 
-
-$\color{#A1ABE4}{ ~❀ ~. }$ <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a>
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/oversleptt">@oversleptt</a> 
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/raysinet-tea">@raysinet-tea</a> 
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/SIGMATHEGOAT">@SIGMATHEGOAT</a> 
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/vilesight">@vilesight</a> 
-
-$\color{#A1ABE4}{ ~❀ .  }$ <a href="https://github.com/yaoiautism">@yaoiautism</a> 
+$\color{#A1ABE4}{ ~✰ ~.  }$ <a href="https://github.com/yaoiautism">@yaoiautism</a> 
 
  
 
