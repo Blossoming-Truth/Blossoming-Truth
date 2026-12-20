@@ -40,16 +40,24 @@ $\color{#A0AAE3}{ ~~~~~~~~~~~~}$   <details>
 
 
   <details>
-    <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y }$ $\color{#FFFFFF}{ ~𝓐wesome }$  $\color{#A0AAE3}{~𝓕riendos ~+ ~𝓕riendgroup ~!}$ </summary>
+    <summary> $\color{#CCE5F4}{~ ⚘ ~. ~𝓜y }$ $\color{#FFFFFF}{ ~𝓐wesome }$  $\color{#A0AAE3}{~𝓕riendos ~!}$ </summary>
     <p>
 
-$\color{#A1ABE4}{ ~1. }$ <a href="https://github.com/NatureRos3">@NatureRos3</a> $\color{#A1ABE4}{ ~HI ~HI ~HELLO!!  }$
+$\color{#FFFFFF}{ ~1. }$ <a href="https://github.com/NatureRos3">@NatureRos3</a> $\color{#FFFFFF}{ ~HI ~HI ~HELLO!!  }$
 
-$\color{#A1ABE4}{ ~2. }$ <a href="https://github.com/StanMarshK1nn1e">@StanMarshKinnie</a> $\color{#FFFFFF}{ ~hellow  }$
+$\color{#D7ECF6}{ ~2. }$ <a href="https://github.com/StanMarshK1nn1e">@StanMarshKinnie</a> $\color{#D7ECF6}{ ~hellow ~!!  }$
 
 $\color{#A1ABE4}{ ~3. }$ <a href="https://github.com/Sera741">@Sera741</a> $\color{#A1ABE4}{ ~hallooo! ~is ~been ~awhile  }$
 
-$\color{#A1ABE4}{ ~4. }$ <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> $\color{#D7ECF6}{ ~yo ~hellloooo!!  }$
+$\color{#FFFFFF}{ ------------------ }$
+
+$\color{#9BA2DE}{ ~𝓣he ~friendgroup ~! }$
+
+$\color{#FFFFFF}{ ~In ~Alphabetical ~Order.. ~NOT ~based ~on ~fav!}$
+
+$\color{#A1ABE4}{ ~1. }$ <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> $\color{#A1ABE4}{ ~Me ~myself ~and ~i }$
+ 
+
    
   </details>
   
