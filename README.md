@@ -72,7 +72,7 @@ $\color{#D7ECF6}{ ~𝄞 ~. }$ <a href="https://github.com/StanMarshK1nn1e">@Stan
 $\color{#A1ABE4}{ ~𐙚  ~. }$ <a href="https://github.com/Sera741">@Sera741</a>
 
 
-$\color{#A1ABE4}{ ~⚡︎ ~.  }$ <a href="https://github.com/vilesight">@vilesight</a> 
+$\color{#A1ABE4}{ ~ᨳ ~.  }$ <a href="https://github.com/vilesight">@vilesight</a> 
 
 $\color{#A1ABE4}{ ~✰ ~.  }$ <a href="https://github.com/yaoiautism">@yaoiautism</a> 
 
